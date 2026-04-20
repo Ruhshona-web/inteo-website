@@ -1,0 +1,329 @@
+@font-face{
+    font-family: "Outfit";
+    src: url(./fonts/Outfit/Outfit-VariableFont_wght.ttf) format(truetype);
+}
+@font-face {
+    font-family: "Playfair Display";
+    src: url(./fonts/Playfair_Display/PlayfairDisplay-Italic-VariableFont_wght.ttf);
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    max-width: 100%;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 60px;
+    padding: 30px 0;
+}
+.header-title{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+.header-title p{
+font-family: Outfit;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 14px;
+line-height: 24px;
+letter-spacing: 0px;
+text-transform: uppercase;
+}
+.header-title button{
+    width: 114px;
+    height: 40px;
+    background: #996830;
+    color: white;
+    border: none;
+    border-radius: 4px;
+}
+.card-1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    margin-bottom: 40px;
+}
+.card-1 h1{
+font-family: Playfair Display;
+font-weight: 500;
+font-style: Italic;
+font-size: 72px;
+line-height: 96px;
+letter-spacing: -2%;
+text-align: center;
+vertical-align: middle;
+}
+.card-1 p{
+font-family: Outfit;
+font-weight: 400;
+font-style: Regular;
+font-size: 20px;
+line-height: 32px;
+letter-spacing: 0%;
+text-align: center;
+vertical-align: middle;
+}
+.card-2_img{
+    width: 100%;
+    margin-top: 50px;
+    display: block;
+}
+.card-2_content{
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    padding: 20px;
+    background: #2C2C2C;
+}
+.card-2_con-box{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: white;
+}
+.card-3{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    margin-top: 100px;
+    padding: 0px 40px;
+}
+.card-3 h1{
+    margin-bottom: 30px;
+font-family: Playfair Display;
+font-weight: 400;
+font-style: Italic;
+font-size: 60px;
+line-height: 72px;
+letter-spacing: -2%;
+vertical-align: middle;
+}
+.card-3 p{
+font-family: Outfit;
+font-weight: 400;
+font-style: Regular;
+font-size: 18px;
+line-height: 32px;
+letter-spacing: 0%;
+vertical-align: middle;
+color: #565656;
+}
+.card-4{
+    display: flex;
+    justify-content:space-around;
+    align-items: center;
+    padding: 20px;
+    gap: 12px;
+    margin-top: 100px;
+    color: #565656;
+}
+.card-4 h1{
+font-family: Playfair Display;
+font-weight: 400;
+font-style: Regular;
+font-size: 60px;
+line-height: 72px;
+letter-spacing: -2%;
+vertical-align: middle;
+}
+.card-4 p{
+font-family: Outfit;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 14px;
+line-height: 20px;
+letter-spacing: 10%;
+vertical-align: middle;
+text-transform: uppercase;
+}
+.card-5{
+    margin-top: 150px;
+}
+.card-5-title{
+font-family: Playfair Display;
+font-weight: 400;
+font-style: Italic;
+font-size: 40px;
+line-height: 72px;
+letter-spacing: -2%;
+max-width: 600px;
+vertical-align: middle;
+}
+.card-5_con-box{
+    display: flex;
+    gap: 30px;
+    margin-top: 60px;
+}
+.card-5_content{
+    display: flex;
+    border: 1px solid #E5E5E5;
+    padding: 30px;
+    border-radius: 6px;
+    background: #fff;;
+    flex-direction: column;
+    width: 100%;
+}
+.card-5_content:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+.card-5_content img{
+    width: 24px;
+    margin-bottom: 15px;
+}
+.card-5_content h1{
+font-family: Playfair Display;
+font-weight: 400;
+font-style: Regular;
+font-size: 24px;
+line-height: 48px;
+letter-spacing: 0px;
+vertical-align: middle;
+}
+.card-5_content p{
+font-family: Outfit;
+font-weight: 400;
+font-style: Regular;
+font-size: 16px;
+line-height: 32px;
+letter-spacing: 0%;
+vertical-align: middle;
+}
+.card-6{
+    display: flex;
+    gap: 60px;
+    margin-top: 120px;
+    padding: 30px;
+}
+.card-6-left{
+    width: 45%;
+    display: flex;
+    flex-direction: column;
+}
+.card-6-left h1{
+font-family: Playfair Display;
+font-weight: 400;
+font-style: Italic;
+font-size: 60px;
+line-height: 72px;
+letter-spacing: -2%;
+vertical-align: middle;
+margin-bottom: 40px;
+}
+.card-6-left button{
+    width: 140px;
+    height: 40px;
+    background: #996830;
+    color: white;
+    margin-top: 40px;
+}
+.card-6-right{
+    width: 60%;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+.card-6-left h2{
+font-family: Playfair Display;
+font-weight: 400;
+font-style: Regular;
+font-size: 36px;
+line-height: 48px;
+letter-spacing: 0px;
+vertical-align: middle;
+}
+.card-6-left p{
+font-family: Outfit;
+font-weight: 400;
+font-style: Regular;
+font-size: 18px;
+line-height: 32px;
+letter-spacing: 0%;
+vertical-align: middle;
+}
+.card-6-con h1{
+font-family: Playfair Display;
+font-weight: 400;
+font-style: Regular;
+font-size: 36px;
+line-height: 48px;
+letter-spacing: 0px;
+vertical-align: middle;
+}
+.card-6-con p{
+font-family: Outfit;
+font-weight: 400;
+font-style: Regular;
+font-size: 18px;
+line-height: 32px;
+letter-spacing: 0%;
+vertical-align: middle;
+}
+.card-7{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-top: 120px;
+    padding-top: 40px;
+    border-top: 1px solid #E5E5E5;
+    padding-left: 40px;
+    padding-right: 40px;
+}
+.card-7-left h2{
+font-family: Playfair Display;
+font-weight: 400;
+font-style: Regular;
+font-size: 48px;
+line-height: 56px;
+letter-spacing: 0px;
+vertical-align: middle;
+}
+.card-7-left p{
+font-family: Playfair Display;
+font-weight: 400;
+font-style: Italic;
+font-size: 48px;
+line-height: 56px;
+letter-spacing: 0px;
+vertical-align: middle;
+color: #996830;  
+}
+.card-7-right{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    text-align: right;
+}
+.card-7-info h2{
+    font-family: Outfit;
+font-weight: 400;
+font-style: Regular;
+font-size: 14px;
+line-height: 24px;
+letter-spacing: 0%;
+vertical-align: middle;
+}
+.card-7-info p{
+font-family: Playfair Display;
+font-weight: 400;
+font-style: Regular;
+font-size: 24px;
+line-height: 32px;
+letter-spacing: 0px;
+vertical-align: middle;
+color: #996830;
+}
+.card-8{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
